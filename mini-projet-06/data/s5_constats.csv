@@ -1,0 +1,5 @@
+Constat,Groupe_A,Groupe_B,Taux_A,Taux_B,Ecart_points,Effectif_A,Effectif_B
+Les femmes survivent plus que les hommes,female,male,0.742,0.1889,55.3,314,577
+La 1re classe survit plus que la 3e,1,3,0.6296,0.2424,38.7,216,491
+Les enfants survivent plus que les adultes,Enfant,Adulte,0.5753,0.355,22.0,73,693
+Cherbourg survit plus que Southampton,Cherbourg,Southampton,0.5536,0.339,21.5,168,646
