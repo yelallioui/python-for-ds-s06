@@ -117,3 +117,15 @@ mini-projet-06/
 ```
 
 Le dossier `result/` est créé par le notebook quand il écrit vos fichiers `s6_tests.csv`, `s6_X_train.csv`, `s6_X_test.csv`, `s6_y_train.csv` et `s6_y_test.csv`.
+
+---
+
+## 📄 Licence
+
+© 2026 **Pr. Youssouf EL ALLIOUI**, USMS Khouribga. Ce cours (textes, notebooks, aide-mémoire) est publié sous licence **[Creative Commons Attribution - Pas d'Utilisation Commerciale - Partage dans les Mêmes Conditions 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr)**. Le texte complet est dans le fichier [`LICENSE`](LICENSE).
+
+- Vous pouvez **copier, partager et adapter** ce cours pour un usage non commercial, **à condition de me citer** et de publier vos versions modifiées **sous la même licence**.
+- Pour tout **usage commercial** (une formation payante, par exemple), écrivez-moi : [y.elallioui@usms.ma](mailto:y.elallioui@usms.ma).
+- **Exception : les données.** `titanic.csv` est un jeu de données public d'origine tierce ; ce fichier et ceux qui en sont dérivés restent soumis aux conditions de leur source.
+
+Pour me citer : « Python pour les sciences de données », séance 6, Pr. Youssouf EL ALLIOUI, USMS Khouribga, https://yelallioui.github.io/python-for-ds/, CC BY-NC-SA 4.0.
