@@ -129,3 +129,5 @@ Le dossier `result/` est créé par le notebook quand il écrit vos fichiers `s6
 - **Exception : les données.** `titanic.csv` est un jeu de données public d'origine tierce ; ce fichier et ceux qui en sont dérivés restent soumis aux conditions de leur source.
 
 Pour me citer : « Python pour les sciences de données », séance 6, Pr. Youssouf EL ALLIOUI, USMS Khouribga, https://yelallioui.github.io/python-for-ds/, CC BY-NC-SA 4.0.
+
+_Version 1.0 · mise à jour le 9 décembre 2026._
