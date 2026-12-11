@@ -9,6 +9,8 @@ Ce dépôt contient **mon TP de la séance 6**. Deux notebooks, à faire **dans 
 | **1** | **Partie 1 · Pratiquer** : 25 exercices en 5 parties : hypothèse et p-valeur, tester avec scipy.stats, conclure honnêtement, préparer le ML, tout rassembler | environ 2 h | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yelallioui/python-for-ds-s06/blob/main/tp-seance-06.ipynb) |
 | **2** | **Partie 2 · Mini‑projet Titanic** : tester les quatre constats de la séance 5, conclure honnêtement, puis préparer le jeu pour le machine learning sans fuite de données | environ 1 h 30 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yelallioui/python-for-ds-s06/blob/main/mini-projet-06/mini-projet-06.ipynb) |
 
+📽️ **Diapos de la séance** : [les feuilleter sur la page du cours](https://yelallioui.github.io/python-for-ds/#diapos-s6) ou [télécharger le PDF](https://yelallioui.github.io/python-for-ds/presentations/Diapos-S6-Conclure.pdf). Les notebooks y renvoient par numéro de diapo.
+
 ---
 
 ## 🚀 Pour commencer : 3 étapes
